@@ -1,5 +1,5 @@
 # Liquid Home - example dashboard: one room, an ambient pop-up and a media pop-up with a touchpad remote.
-# Paste into a new dashboard (raw configuration editor) and replace the entity ids with your own. See INSTALL.md.
+# Paste into a new dashboard (raw configuration editor) and replace the entity ids with your own. See README.md.
 views:
 - title: Living room
   path: living-room
