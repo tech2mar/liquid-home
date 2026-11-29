@@ -1,5 +1,7 @@
 # Liquid Home
 
+[![Validate](https://github.com/tech2mar/liquid-home/actions/workflows/validate.yaml/badge.svg)](https://github.com/tech2mar/liquid-home/actions/workflows/validate.yaml)
+
 A dashboard design for Home Assistant. It is a set of themes and a few Bubble Card modules, plus one example room you can copy.
 
 I built it for a house where not everybody wants to deal with Home Assistant. So every room looks the same, every tile has the same size, and a tile tells you in one line what the device is doing.
