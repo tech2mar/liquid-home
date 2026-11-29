@@ -1,0 +1,664 @@
+# Liquid Home - example dashboard: one room, an ambient pop-up and a media pop-up with a touchpad remote.
+# Paste into a new dashboard (raw configuration editor) and replace the entity ids with your own. See INSTALL.md.
+views:
+- title: Living room
+  path: living-room
+  icon: mdi:sofa
+  type: sections
+  max_columns: 1
+  background:
+    image: /local/liquid-home/zen_foto_9.jpg
+    opacity: 45
+    alignment: center
+    size: cover
+    repeat: no-repeat
+    attachment: fixed
+  sections:
+  - type: grid
+    cards:
+    - type: heading
+      heading: Lights
+      heading_style: title
+      icon: mdi:lightbulb-group
+    - type: custom:bubble-card
+      card_type: button
+      button_type: switch
+      entity: light.living_room_ceiling
+      name: Ceiling
+      icon: mdi:ceiling-light
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: &id001
+        action: more-info
+      button_action:
+        tap_action:
+          action: toggle
+        hold_action: *id001
+      grid_options:
+        columns: 6
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+    - type: custom:bubble-card
+      card_type: button
+      button_type: slider
+      entity: light.living_room_ambient
+      name: Ambient
+      icon: mdi:lamps
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: &id002
+        action: navigate
+        navigation_path: '#living-ambient'
+      button_action:
+        tap_action: *id002
+        hold_action: *id001
+      grid_options:
+        columns: 6
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+      relative_slide: true
+    - type: heading
+      heading: Blinds
+      heading_style: title
+      icon: mdi:blinds
+    - type: custom:bubble-card
+      card_type: button
+      button_type: state
+      entity: cover.living_room_blind
+      name: Window blind
+      icon: mdi:blinds
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: *id001
+      button_action:
+        tap_action: *id001
+        hold_action: *id001
+      grid_options:
+        columns: 12
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+    - type: heading
+      heading: Climate
+      heading_style: title
+      icon: mdi:thermostat
+    - type: custom:bubble-card
+      card_type: button
+      button_type: state
+      entity: climate.living_room
+      name: Heating
+      icon: mdi:radiator
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: *id001
+      button_action:
+        tap_action: *id001
+        hold_action: *id001
+      grid_options:
+        columns: 6
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+    - type: custom:bubble-card
+      card_type: button
+      button_type: state
+      entity: sensor.living_room_temperature
+      name: Temperature
+      icon: mdi:thermometer
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: *id001
+      button_action:
+        tap_action: *id001
+        hold_action: *id001
+      grid_options:
+        columns: 6
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_value
+    - type: heading
+      heading: Media
+      heading_style: title
+      icon: mdi:television-play
+    - type: custom:bubble-card
+      card_type: button
+      button_type: state
+      entity: media_player.living_room_tv
+      name: TV
+      icon: mdi:television
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: &id003
+        action: navigate
+        navigation_path: '#media'
+      button_action:
+        tap_action: *id003
+        hold_action: *id001
+      grid_options:
+        columns: 12
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+    - type: heading
+      heading: Doors and sensors
+      heading_style: title
+      icon: mdi:shield-home
+    - type: custom:bubble-card
+      card_type: button
+      button_type: state
+      entity: binary_sensor.patio_door
+      name: Patio door
+      icon: mdi:door
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: *id001
+      button_action:
+        tap_action: *id001
+        hold_action: *id001
+      grid_options:
+        columns: 6
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+    - type: custom:bubble-card
+      card_type: button
+      button_type: state
+      entity: binary_sensor.living_room_presence
+      name: Presence
+      icon: mdi:motion-sensor
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: *id001
+      button_action:
+        tap_action: *id001
+        hold_action: *id001
+      grid_options:
+        columns: 6
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+    - type: custom:bubble-card
+      card_type: button
+      button_type: state
+      entity: binary_sensor.living_room_smoke
+      name: Smoke detector
+      icon: mdi:smoke-detector
+      show_state: true
+      card_layout: large
+      scrolling_effect: false
+      tap_action: *id001
+      button_action:
+        tap_action: *id001
+        hold_action: *id001
+      grid_options:
+        columns: 12
+        rows: auto
+      modules:
+      - lh_base
+      - lh_tile
+      - lh_detail
+  - type: grid
+    cards:
+    - type: custom:bubble-card
+      card_type: pop-up
+      hash: '#living-ambient'
+      name: Ambient
+      icon: mdi:lamps
+      show_header: true
+      popup_mode: centered
+      full_width_on_mobile: true
+      scrolling_effect: false
+      modules:
+      - lh_base
+      styles: |2
+
+        .bubble-button-card-container, .bubble-container, ha-card { border-color: rgba(255,255,255,0.06) !important; box-shadow: none !important; }
+        .bubble-icon-container { border-color: rgba(255,255,255,0.05) !important; box-shadow: none !important; }
+        /* header and close button: 56 px high, same radius as the tiles */
+        .bubble-header .bubble-button-card-container, .bubble-header .bubble-button-card, .bubble-header .bubble-button-background, .bubble-close-button { border-radius: 20px !important; }
+        .bubble-header .bubble-button-card-container, .bubble-close-button { border: 1px solid rgba(255,255,255,0.06) !important; box-sizing: border-box !important; }
+      cards:
+      - type: custom:bubble-card
+        card_type: button
+        button_type: slider
+        entity: light.living_room_ambient
+        name: All
+        icon: mdi:lamps
+        show_state: true
+        card_layout: large
+        scrolling_effect: false
+        tap_action: *id001
+        button_action:
+          tap_action: *id001
+          hold_action: *id001
+        grid_options:
+          columns: 12
+          rows: auto
+        modules:
+        - lh_base
+        - lh_tile
+        - lh_detail
+        relative_slide: true
+      - type: grid
+        columns: 2
+        square: false
+        cards:
+        - type: custom:bubble-card
+          card_type: button
+          button_type: slider
+          entity: light.living_room_sideboard
+          name: Sideboard
+          icon: mdi:led-strip-variant
+          show_state: true
+          card_layout: large
+          scrolling_effect: false
+          tap_action: *id001
+          button_action:
+            tap_action: *id001
+            hold_action: *id001
+          grid_options:
+            columns: 6
+            rows: auto
+          modules:
+          - lh_base
+          - lh_tile
+          - lh_detail
+          relative_slide: true
+        - type: custom:bubble-card
+          card_type: button
+          button_type: switch
+          entity: light.living_room_floor_lamp
+          name: Floor lamp
+          icon: mdi:floor-lamp
+          show_state: true
+          card_layout: large
+          scrolling_effect: false
+          tap_action: *id001
+          button_action:
+            tap_action:
+              action: toggle
+            hold_action: *id001
+          grid_options:
+            columns: 6
+            rows: auto
+          modules:
+          - lh_base
+          - lh_tile
+          - lh_detail
+      - type: custom:bubble-card
+        card_type: button
+        button_type: switch
+        entity: light.living_room_shelf
+        name: Shelf
+        icon: mdi:led-strip
+        show_state: true
+        card_layout: large
+        scrolling_effect: false
+        tap_action: *id001
+        button_action:
+          tap_action:
+            action: toggle
+          hold_action: *id001
+        grid_options:
+          columns: 12
+          rows: auto
+        modules:
+        - lh_base
+        - lh_tile
+        - lh_detail
+      entity: light.living_room_ambient
+    - type: custom:bubble-card
+      card_type: pop-up
+      hash: '#media'
+      name: Media
+      icon: mdi:television-play
+      show_header: true
+      popup_mode: centered
+      full_width_on_mobile: true
+      scrolling_effect: false
+      modules:
+      - lh_base
+      styles: |2
+
+        .bubble-button-card-container, .bubble-container, ha-card { border-color: rgba(255,255,255,0.06) !important; box-shadow: none !important; }
+        .bubble-icon-container { border-color: rgba(255,255,255,0.05) !important; box-shadow: none !important; }
+        /* header and close button: 56 px high, same radius as the tiles */
+        .bubble-header .bubble-button-card-container, .bubble-header .bubble-button-card, .bubble-header .bubble-button-background, .bubble-close-button { border-radius: 20px !important; }
+        .bubble-header .bubble-button-card-container, .bubble-close-button { border: 1px solid rgba(255,255,255,0.06) !important; box-sizing: border-box !important; }
+      cards:
+      - type: grid
+        columns: 2
+        square: false
+        cards:
+        - type: custom:bubble-card
+          card_type: button
+          button_type: name
+          name: TV
+          icon: mdi:television
+          show_state: false
+          tap_action: &id004
+            action: perform-action
+            perform_action: input_select.select_option
+            target:
+              entity_id: input_select.media_tab
+            data:
+              option: TV
+          button_action:
+            tap_action: *id004
+          modules:
+          - lh_base
+          - lh_glass
+          styles: |
+            .bubble-button-card-container { height: 56px !important; min-height: 56px !important; border-radius: 20px !important; border: 1px solid rgba(255,255,255,0.06) !important; box-sizing: border-box !important; box-shadow: none !important; background: ${hass.states['input_select.media_tab'] && hass.states['input_select.media_tab'].state === 'TV' ? 'linear-gradient(135deg, rgba(216,207,191,0.42), rgba(216,207,191,0.14)), rgba(30,28,24,0.66)' : 'rgba(30,31,36,0.62)'} !important; }
+            .bubble-button-card, .bubble-button-background { border-radius: 19px !important; }
+            .bubble-button-card { justify-content: center !important; align-items: center !important; padding: 0 !important; margin: 0 !important; width: 100% !important; }
+            .bubble-content-container { display: flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; width: 100% !important; flex-grow: 0 !important; }
+            .bubble-icon-container { display: flex !important; align-items: center !important; justify-content: center !important; background: transparent !important; border: none !important; box-shadow: none !important; width: 24px !important; height: 24px !important; min-width: 24px !important; min-height: 24px !important; margin: 0 !important; padding: 0 !important; }
+            .bubble-icon-container::after { display: none !important; }
+            .bubble-icon { color: #f4efe6 !important; --mdc-icon-size: 24px !important; margin: 0 !important; }
+            .bubble-name-container { position: static !important; margin: 0 !important; padding: 0 !important; width: auto !important; flex: 0 1 auto !important; min-width: 0 !important; display: flex !important; align-items: center !important; justify-content: center !important; }
+            .bubble-name { color: #fff !important; font-weight: 600 !important; font-size: 15px !important; width: auto !important; margin: 0 !important; }
+            .bubble-state, .bubble-sub-button-container { display: none !important; }
+        - type: custom:bubble-card
+          card_type: button
+          button_type: name
+          name: Speakers
+          icon: mdi:speaker
+          show_state: false
+          tap_action: &id005
+            action: perform-action
+            perform_action: input_select.select_option
+            target:
+              entity_id: input_select.media_tab
+            data:
+              option: Speakers
+          button_action:
+            tap_action: *id005
+          modules:
+          - lh_base
+          - lh_glass
+          styles: |
+            .bubble-button-card-container { height: 56px !important; min-height: 56px !important; border-radius: 20px !important; border: 1px solid rgba(255,255,255,0.06) !important; box-sizing: border-box !important; box-shadow: none !important; background: ${hass.states['input_select.media_tab'] && hass.states['input_select.media_tab'].state === 'Speakers' ? 'linear-gradient(135deg, rgba(216,207,191,0.42), rgba(216,207,191,0.14)), rgba(30,28,24,0.66)' : 'rgba(30,31,36,0.62)'} !important; }
+            .bubble-button-card, .bubble-button-background { border-radius: 19px !important; }
+            .bubble-button-card { justify-content: center !important; align-items: center !important; padding: 0 !important; margin: 0 !important; width: 100% !important; }
+            .bubble-content-container { display: flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; width: 100% !important; flex-grow: 0 !important; }
+            .bubble-icon-container { display: flex !important; align-items: center !important; justify-content: center !important; background: transparent !important; border: none !important; box-shadow: none !important; width: 24px !important; height: 24px !important; min-width: 24px !important; min-height: 24px !important; margin: 0 !important; padding: 0 !important; }
+            .bubble-icon-container::after { display: none !important; }
+            .bubble-icon { color: #f4efe6 !important; --mdc-icon-size: 24px !important; margin: 0 !important; }
+            .bubble-name-container { position: static !important; margin: 0 !important; padding: 0 !important; width: auto !important; flex: 0 1 auto !important; min-width: 0 !important; display: flex !important; align-items: center !important; justify-content: center !important; }
+            .bubble-name { color: #fff !important; font-weight: 600 !important; font-size: 15px !important; width: auto !important; margin: 0 !important; }
+            .bubble-state, .bubble-sub-button-container { display: none !important; }
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: input_select.media_tab
+          state: TV
+        card:
+          type: custom:universal-remote-card
+          remote_id: remote.living_room_tv
+          media_player_id: media_player.living_room_tv
+          keyboard_id: remote.living_room_tv
+          platform: Android TV
+          haptics: true
+          autofill_entity_id: true
+          rows:
+          - - power
+            - back
+            - home
+            - vol_mute
+          - - youtube
+            - netflix
+            - spotify
+            - jellyfin
+          - - touchpad
+          - - vol_down
+            - vol_up
+            - play
+            - pause
+          custom_actions:
+          - type: button
+            name: power
+            icon: mdi:power
+            tap_action:
+              action: perform-action
+              perform_action: remote.send_command
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                command: POWER
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: back
+            icon: mdi:arrow-left
+            tap_action:
+              action: perform-action
+              perform_action: remote.send_command
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                command: BACK
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: home
+            icon: mdi:home
+            tap_action:
+              action: perform-action
+              perform_action: remote.send_command
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                command: HOME
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: vol_mute
+            icon: mdi:volume-mute
+            tap_action:
+              action: perform-action
+              perform_action: media_player.volume_mute
+              target:
+                entity_id: media_player.living_room_tv
+              data:
+                is_volume_muted: true
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: vol_down
+            icon: mdi:volume-minus
+            tap_action:
+              action: perform-action
+              perform_action: media_player.volume_down
+              target:
+                entity_id: media_player.living_room_tv
+              data: {}
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+            hold_action:
+              action: repeat
+          - type: button
+            name: vol_up
+            icon: mdi:volume-plus
+            tap_action:
+              action: perform-action
+              perform_action: media_player.volume_up
+              target:
+                entity_id: media_player.living_room_tv
+              data: {}
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+            hold_action:
+              action: repeat
+          - type: button
+            name: youtube
+            icon: mdi:youtube
+            tap_action:
+              action: perform-action
+              perform_action: remote.turn_on
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                activity: com.google.android.youtube.tv
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: netflix
+            icon: mdi:netflix
+            tap_action:
+              action: perform-action
+              perform_action: remote.turn_on
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                activity: com.netflix.ninja
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: spotify
+            icon: mdi:spotify
+            tap_action:
+              action: perform-action
+              perform_action: remote.turn_on
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                activity: com.spotify.tv.android
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: jellyfin
+            icon: mdi:jellyfish
+            tap_action:
+              action: perform-action
+              perform_action: remote.turn_on
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                activity: org.jellyfin.androidtv
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: play
+            icon: mdi:play
+            tap_action:
+              action: perform-action
+              perform_action: remote.send_command
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                command: MEDIA_PLAY
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: button
+            name: pause
+            icon: mdi:pause
+            tap_action:
+              action: perform-action
+              perform_action: remote.send_command
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                command: MEDIA_PAUSE
+            styles: 'button { border-radius: 20px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.06); box-shadow: none; } button:active { transform: scale(0.96); }'
+          - type: touchpad
+            name: touchpad
+            tap_action:
+              action: perform-action
+              perform_action: remote.send_command
+              target:
+                entity_id: remote.living_room_tv
+              data:
+                command: DPAD_CENTER
+            up:
+              tap_action:
+                action: perform-action
+                perform_action: remote.send_command
+                target:
+                  entity_id: remote.living_room_tv
+                data:
+                  command: DPAD_UP
+              hold_action:
+                action: repeat
+            down:
+              tap_action:
+                action: perform-action
+                perform_action: remote.send_command
+                target:
+                  entity_id: remote.living_room_tv
+                data:
+                  command: DPAD_DOWN
+              hold_action:
+                action: repeat
+            left:
+              tap_action:
+                action: perform-action
+                perform_action: remote.send_command
+                target:
+                  entity_id: remote.living_room_tv
+                data:
+                  command: DPAD_LEFT
+              hold_action:
+                action: repeat
+            right:
+              tap_action:
+                action: perform-action
+                perform_action: remote.send_command
+                target:
+                  entity_id: remote.living_room_tv
+                data:
+                  command: DPAD_RIGHT
+              hold_action:
+                action: repeat
+          styles: |2
+
+            :host { display: block; --icon-size: 26px; --ha-card-background: transparent; --card-background-color: transparent; --ha-card-border-width: 0; --ha-card-box-shadow: none;
+              background: rgba(30,31,36,0.88); border-radius: 20px; padding: 12px; box-sizing: border-box; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+              border: 1px solid rgba(255,255,255,0.06) !important; box-shadow: 0 2px 8px rgba(0,0,0,0.20) !important; }
+            ha-card { background: transparent !important; border: none !important; box-shadow: none !important; padding: 0 !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+            /* every key is 56 px high and equally wide; rows end at the same edges as the touchpad */
+            .row { justify-content: stretch; gap: 8px !important; margin: 0 0 8px !important; padding: 0 !important; }
+            .row:last-child { margin-bottom: 0 !important; }
+            remote-button { flex: 1 1 0 !important; margin: 0 !important; width: auto !important; min-width: 0 !important; height: 56px !important; min-height: 56px !important; border-radius: 20px !important; }
+            remote-button::part(button) { width: 100% !important; min-width: 0 !important; height: 56px !important; min-height: 56px !important; padding: 0 !important; box-sizing: border-box; border-radius: 20px !important;
+              background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); }
+            remote-button::part(icon) { --mdc-icon-size: 26px !important; width: 26px !important; height: 26px !important; color: #f4efe6; }
+            /* the touchpad takes the height that is left in the pop-up */
+            remote-touchpad { width: 100%; margin: 0 !important; }
+            remote-touchpad::part(toucharea) { height: max(130px, calc(100dvh - 556px - env(safe-area-inset-bottom, 0px))) !important; touch-action: none !important;
+              background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; box-sizing: border-box; }
+      - type: conditional
+        conditions:
+        - condition: state
+          entity: input_select.media_tab
+          state: Speakers
+        card:
+          type: vertical-stack
+          cards:
+          - type: tile
+            entity: media_player.kitchen_speaker
+            name: Kitchen speaker
+            features:
+            - type: media-player-playback
+            - type: media-player-volume-slider
+          - type: tile
+            entity: media_player.office_speaker
+            name: Office speaker
+            features:
+            - type: media-player-playback
+            - type: media-player-volume-slider

@@ -1,0 +1,934 @@
+# Liquid Home - themes for Home Assistant (each with a light and a dark mode).
+# Made for dashboards built with Bubble Card; see README.md.
+Velvet Bordeaux:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#A35D6E'
+  accent-color: '#C9A07E'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      sidebar-background-color: rgba(255,255,255,0.86)
+      sidebar-text-color: '#241E20'
+      sidebar-icon-color: '#75696C'
+      sidebar-selected-text-color: '#A35D6E'
+      sidebar-selected-icon-color: '#A35D6E'
+      sidebar-selected-background-color: '#A35D6E'
+      bubble-main-background-color: rgba(255,255,255,0.8)
+      bubble-button-main-background-color: rgba(255,255,255,0.8)
+      zen-bg: rgba(255,255,255,0.8)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#241E20'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 50%), rgba(255,255,255,0.8)
+      liquid-card-fallback: rgba(255,255,255,0.86)
+      liquid-card-filter: blur(12px) saturate(115%)
+      liquid-chip-background: rgba(255,255,255,0.84)
+      liquid-border: rgba(255,255,255,0.22)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07), inset 0 1px 0 rgba(255,255,255,0.25)
+      liquid-dialog-background: rgba(255,255,255,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(163,93,110,0.16) 0%, rgba(163,93,110,0) 60%), linear-gradient(180deg, #F4F0EE 0%, #EAE3E1 100%) fixed'
+      primary-background-color: '#F4F0EE'
+      secondary-background-color: '#EAE3E1'
+      app-header-background-color: '#F4F0EE'
+      app-theme-color: '#F4F0EE'
+      app-header-text-color: '#241E20'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      primary-text-color: '#241E20'
+      secondary-text-color: '#75696C'
+      state-icon-color: '#75696C'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#E8B04A'
+    dark:
+      sidebar-background-color: rgba(30,31,36,0.9)
+      sidebar-text-color: '#F1ECEC'
+      sidebar-icon-color: '#ABA3A5'
+      sidebar-selected-text-color: '#A35D6E'
+      sidebar-selected-icon-color: '#A35D6E'
+      sidebar-selected-background-color: '#A35D6E'
+      bubble-main-background-color: rgba(30,31,36,0.62)
+      bubble-button-main-background-color: rgba(30,31,36,0.62)
+      zen-bg: rgba(30,31,36,0.62)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#F1ECEC'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%), rgba(30,31,36,0.62)
+      liquid-card-fallback: rgba(30,31,36,0.86)
+      liquid-card-filter: blur(20px) saturate(115%)
+      liquid-chip-background: rgba(30,31,36,0.84)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.05)
+      liquid-dialog-background: rgba(30,31,36,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(163,93,110,0.22) 0%, rgba(163,93,110,0) 60%), linear-gradient(180deg, #121114 0%, #18161A 100%) fixed'
+      primary-background-color: '#121114'
+      secondary-background-color: '#18161A'
+      app-header-background-color: '#121114'
+      app-theme-color: '#121114'
+      app-header-text-color: '#F1ECEC'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      primary-text-color: '#F1ECEC'
+      secondary-text-color: '#ABA3A5'
+      state-icon-color: '#ABA3A5'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#F2C97A'
+Velvet Indigo:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#6E74B0'
+  accent-color: '#C7A8B8'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      sidebar-background-color: rgba(255,255,255,0.86)
+      sidebar-text-color: '#1C1F2B'
+      sidebar-icon-color: '#666A7D'
+      sidebar-selected-text-color: '#6E74B0'
+      sidebar-selected-icon-color: '#6E74B0'
+      sidebar-selected-background-color: '#6E74B0'
+      bubble-main-background-color: rgba(255,255,255,0.8)
+      bubble-button-main-background-color: rgba(255,255,255,0.8)
+      zen-bg: rgba(255,255,255,0.8)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#1C1F2B'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 50%), rgba(255,255,255,0.8)
+      liquid-card-fallback: rgba(255,255,255,0.86)
+      liquid-card-filter: blur(12px) saturate(115%)
+      liquid-chip-background: rgba(255,255,255,0.84)
+      liquid-border: rgba(255,255,255,0.22)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07), inset 0 1px 0 rgba(255,255,255,0.25)
+      liquid-dialog-background: rgba(255,255,255,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(110,116,176,0.16) 0%, rgba(110,116,176,0) 60%), linear-gradient(180deg, #F0F1F5 0%, #E3E5ED 100%) fixed'
+      primary-background-color: '#F0F1F5'
+      secondary-background-color: '#E3E5ED'
+      app-header-background-color: '#F0F1F5'
+      app-theme-color: '#F0F1F5'
+      app-header-text-color: '#1C1F2B'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      primary-text-color: '#1C1F2B'
+      secondary-text-color: '#666A7D'
+      state-icon-color: '#666A7D'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#E8B04A'
+    dark:
+      sidebar-background-color: rgba(30,31,36,0.9)
+      sidebar-text-color: '#ECEDF3'
+      sidebar-icon-color: '#A4A7B5'
+      sidebar-selected-text-color: '#6E74B0'
+      sidebar-selected-icon-color: '#6E74B0'
+      sidebar-selected-background-color: '#6E74B0'
+      bubble-main-background-color: rgba(30,31,36,0.62)
+      bubble-button-main-background-color: rgba(30,31,36,0.62)
+      zen-bg: rgba(30,31,36,0.62)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#ECEDF3'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%), rgba(30,31,36,0.62)
+      liquid-card-fallback: rgba(30,31,36,0.86)
+      liquid-card-filter: blur(20px) saturate(115%)
+      liquid-chip-background: rgba(30,31,36,0.84)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.05)
+      liquid-dialog-background: rgba(30,31,36,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(110,116,176,0.22) 0%, rgba(110,116,176,0) 60%), linear-gradient(180deg, #111216 0%, #16171D 100%) fixed'
+      primary-background-color: '#111216'
+      secondary-background-color: '#16171D'
+      app-header-background-color: '#111216'
+      app-theme-color: '#111216'
+      app-header-text-color: '#ECEDF3'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      primary-text-color: '#ECEDF3'
+      secondary-text-color: '#A4A7B5'
+      state-icon-color: '#A4A7B5'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#F2C97A'
+Home Matte:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#7FA8C9'
+  accent-color: '#DEBA8C'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      bubble-main-background-color: rgba(255,255,255,1)
+      bubble-button-main-background-color: rgba(255,255,255,1)
+      zen-bg: rgba(255,255,255,1)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#22211F'
+      liquid-card-background: rgb(255,255,255)
+      liquid-card-fallback: rgba(255,255,255,1)
+      liquid-card-filter: none
+      liquid-chip-background: rgba(255,255,255,1)
+      liquid-border: rgba(0,0,0,0.06)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07)
+      liquid-dialog-background: rgba(255,255,255,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(127,168,201,0.16) 0%, rgba(127,168,201,0) 60%), linear-gradient(180deg, #F2EFEA 0%, #E7E2DA 100%) fixed'
+      primary-background-color: '#F2EFEA'
+      secondary-background-color: '#E7E2DA'
+      app-header-background-color: '#F2EFEA'
+      app-theme-color: '#F2EFEA'
+      app-header-text-color: '#22211F'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      sidebar-background-color: '#F2EFEA'
+      primary-text-color: '#22211F'
+      secondary-text-color: '#6F6A63'
+      state-icon-color: '#6F6A63'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#F2B544'
+    dark:
+      bubble-main-background-color: rgba(34,35,41,1)
+      bubble-button-main-background-color: rgba(34,35,41,1)
+      zen-bg: rgba(34,35,41,1)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#F1EFEA'
+      liquid-card-background: rgb(34,35,41)
+      liquid-card-fallback: rgba(34,35,41,1)
+      liquid-card-filter: none
+      liquid-chip-background: rgba(34,35,41,1)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18)
+      liquid-dialog-background: rgba(34,35,41,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(127,168,201,0.22) 0%, rgba(127,168,201,0) 60%), linear-gradient(180deg, #15161A 0%, #1B1C21 100%) fixed'
+      primary-background-color: '#15161A'
+      secondary-background-color: '#1B1C21'
+      app-header-background-color: '#15161A'
+      app-theme-color: '#15161A'
+      app-header-text-color: '#F1EFEA'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      sidebar-background-color: '#15161A'
+      primary-text-color: '#F1EFEA'
+      secondary-text-color: '#AAA6A0'
+      state-icon-color: '#AAA6A0'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#FFD27A'
+Terracotta:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#C8643F'
+  accent-color: '#E0A458'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      bubble-main-background-color: rgba(255,252,247,0.8)
+      bubble-button-main-background-color: rgba(255,252,247,0.8)
+      zen-bg: rgba(255,252,247,0.8)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#2B2420'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 50%), rgba(255,252,247,0.8)
+      liquid-card-fallback: rgba(255,252,247,0.86)
+      liquid-card-filter: blur(12px) saturate(115%)
+      liquid-chip-background: rgba(255,252,247,0.84)
+      liquid-border: rgba(255,255,255,0.22)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07), inset 0 1px 0 rgba(255,255,255,0.25)
+      liquid-dialog-background: rgba(255,252,247,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(200,100,63,0.16) 0%, rgba(200,100,63,0) 60%), linear-gradient(180deg, #F7F1E8 0%, #EFE3D3 100%) fixed'
+      primary-background-color: '#F7F1E8'
+      secondary-background-color: '#EFE3D3'
+      app-header-background-color: '#F7F1E8'
+      app-theme-color: '#F7F1E8'
+      app-header-text-color: '#2B2420'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      sidebar-background-color: '#F7F1E8'
+      primary-text-color: '#2B2420'
+      secondary-text-color: '#7A6A5E'
+      state-icon-color: '#7A6A5E'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#E89B3C'
+    dark:
+      bubble-main-background-color: rgba(40,29,25,0.62)
+      bubble-button-main-background-color: rgba(40,29,25,0.62)
+      zen-bg: rgba(40,29,25,0.62)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#F5ECE4'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%), rgba(40,29,25,0.62)
+      liquid-card-fallback: rgba(40,29,25,0.86)
+      liquid-card-filter: blur(20px) saturate(115%)
+      liquid-chip-background: rgba(40,29,25,0.84)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.05)
+      liquid-dialog-background: rgba(40,29,25,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(200,100,63,0.22) 0%, rgba(200,100,63,0) 60%), linear-gradient(180deg, #1A1412 0%, #241A16 100%) fixed'
+      primary-background-color: '#1A1412'
+      secondary-background-color: '#241A16'
+      app-header-background-color: '#1A1412'
+      app-theme-color: '#1A1412'
+      app-header-text-color: '#F5ECE4'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      sidebar-background-color: '#1A1412'
+      primary-text-color: '#F5ECE4'
+      secondary-text-color: '#BFAEA2'
+      state-icon-color: '#BFAEA2'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#F2B36A'
+Nordic:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#5B8DB8'
+  accent-color: '#9FC3D9'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      bubble-main-background-color: rgba(255,255,255,0.8)
+      bubble-button-main-background-color: rgba(255,255,255,0.8)
+      zen-bg: rgba(255,255,255,0.8)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#1E2730'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 50%), rgba(255,255,255,0.8)
+      liquid-card-fallback: rgba(255,255,255,0.86)
+      liquid-card-filter: blur(12px) saturate(115%)
+      liquid-chip-background: rgba(255,255,255,0.84)
+      liquid-border: rgba(255,255,255,0.22)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07), inset 0 1px 0 rgba(255,255,255,0.25)
+      liquid-dialog-background: rgba(255,255,255,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(91,141,184,0.16) 0%, rgba(91,141,184,0) 60%), linear-gradient(180deg, #EEF2F5 0%, #E1E8EE 100%) fixed'
+      primary-background-color: '#EEF2F5'
+      secondary-background-color: '#E1E8EE'
+      app-header-background-color: '#EEF2F5'
+      app-theme-color: '#EEF2F5'
+      app-header-text-color: '#1E2730'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      sidebar-background-color: '#EEF2F5'
+      primary-text-color: '#1E2730'
+      secondary-text-color: '#64717E'
+      state-icon-color: '#64717E'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#F0C24B'
+    dark:
+      bubble-main-background-color: rgba(26,33,41,0.62)
+      bubble-button-main-background-color: rgba(26,33,41,0.62)
+      zen-bg: rgba(26,33,41,0.62)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#EAF0F5'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%), rgba(26,33,41,0.62)
+      liquid-card-fallback: rgba(26,33,41,0.86)
+      liquid-card-filter: blur(20px) saturate(115%)
+      liquid-chip-background: rgba(26,33,41,0.84)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.05)
+      liquid-dialog-background: rgba(26,33,41,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(91,141,184,0.22) 0%, rgba(91,141,184,0) 60%), linear-gradient(180deg, #0F1419 0%, #151C23 100%) fixed'
+      primary-background-color: '#0F1419'
+      secondary-background-color: '#151C23'
+      app-header-background-color: '#0F1419'
+      app-theme-color: '#0F1419'
+      app-header-text-color: '#EAF0F5'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      sidebar-background-color: '#0F1419'
+      primary-text-color: '#EAF0F5'
+      secondary-text-color: '#A3B0BD'
+      state-icon-color: '#A3B0BD'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#F5D27A'
+Midnight:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#D9B35F'
+  accent-color: '#7C93D6'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      bubble-main-background-color: rgba(255,255,255,0.8)
+      bubble-button-main-background-color: rgba(255,255,255,0.8)
+      zen-bg: rgba(255,255,255,0.8)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#141A33'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 50%), rgba(255,255,255,0.8)
+      liquid-card-fallback: rgba(255,255,255,0.86)
+      liquid-card-filter: blur(12px) saturate(115%)
+      liquid-chip-background: rgba(255,255,255,0.84)
+      liquid-border: rgba(255,255,255,0.22)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07), inset 0 1px 0 rgba(255,255,255,0.25)
+      liquid-dialog-background: rgba(255,255,255,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(217,179,95,0.16) 0%, rgba(217,179,95,0) 60%), linear-gradient(180deg, #EEF0F7 0%, #E0E4F0 100%) fixed'
+      primary-background-color: '#EEF0F7'
+      secondary-background-color: '#E0E4F0'
+      app-header-background-color: '#EEF0F7'
+      app-theme-color: '#EEF0F7'
+      app-header-text-color: '#141A33'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      sidebar-background-color: '#EEF0F7'
+      primary-text-color: '#141A33'
+      secondary-text-color: '#5F6785'
+      state-icon-color: '#5F6785'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#D9A441'
+    dark:
+      bubble-main-background-color: rgba(16,22,44,0.62)
+      bubble-button-main-background-color: rgba(16,22,44,0.62)
+      zen-bg: rgba(16,22,44,0.62)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#EEF0FA'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%), rgba(16,22,44,0.62)
+      liquid-card-fallback: rgba(16,22,44,0.86)
+      liquid-card-filter: blur(20px) saturate(115%)
+      liquid-chip-background: rgba(16,22,44,0.84)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.05)
+      liquid-dialog-background: rgba(16,22,44,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(217,179,95,0.22) 0%, rgba(217,179,95,0) 60%), linear-gradient(180deg, #070B1A 0%, #0E1430 100%) fixed'
+      primary-background-color: '#070B1A'
+      secondary-background-color: '#0E1430'
+      app-header-background-color: '#070B1A'
+      app-theme-color: '#070B1A'
+      app-header-text-color: '#EEF0FA'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      sidebar-background-color: '#070B1A'
+      primary-text-color: '#EEF0FA'
+      secondary-text-color: '#A6AED0'
+      state-icon-color: '#A6AED0'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#F0C977'
+Forest:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#6F9A5B'
+  accent-color: '#B08A5A'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      bubble-main-background-color: rgba(255,255,252,0.8)
+      bubble-button-main-background-color: rgba(255,255,252,0.8)
+      zen-bg: rgba(255,255,252,0.8)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#1F261E'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 50%), rgba(255,255,252,0.8)
+      liquid-card-fallback: rgba(255,255,252,0.86)
+      liquid-card-filter: blur(12px) saturate(115%)
+      liquid-chip-background: rgba(255,255,252,0.84)
+      liquid-border: rgba(255,255,255,0.22)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07), inset 0 1px 0 rgba(255,255,255,0.25)
+      liquid-dialog-background: rgba(255,255,252,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(111,154,91,0.16) 0%, rgba(111,154,91,0) 60%), linear-gradient(180deg, #F0F2EB 0%, #E3E8DA 100%) fixed'
+      primary-background-color: '#F0F2EB'
+      secondary-background-color: '#E3E8DA'
+      app-header-background-color: '#F0F2EB'
+      app-theme-color: '#F0F2EB'
+      app-header-text-color: '#1F261E'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      sidebar-background-color: '#F0F2EB'
+      primary-text-color: '#1F261E'
+      secondary-text-color: '#66705F'
+      state-icon-color: '#66705F'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#E3B04B'
+    dark:
+      bubble-main-background-color: rgba(24,32,26,0.62)
+      bubble-button-main-background-color: rgba(24,32,26,0.62)
+      zen-bg: rgba(24,32,26,0.62)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#ECF1E8'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%), rgba(24,32,26,0.62)
+      liquid-card-fallback: rgba(24,32,26,0.86)
+      liquid-card-filter: blur(20px) saturate(115%)
+      liquid-chip-background: rgba(24,32,26,0.84)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.05)
+      liquid-dialog-background: rgba(24,32,26,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(111,154,91,0.22) 0%, rgba(111,154,91,0) 60%), linear-gradient(180deg, #0E1410 0%, #151D17 100%) fixed'
+      primary-background-color: '#0E1410'
+      secondary-background-color: '#151D17'
+      app-header-background-color: '#0E1410'
+      app-theme-color: '#0E1410'
+      app-header-text-color: '#ECF1E8'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      sidebar-background-color: '#0E1410'
+      primary-text-color: '#ECF1E8'
+      secondary-text-color: '#A5B19F'
+      state-icon-color: '#A5B19F'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#F0CC7A'
+Ocean:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--liquid-border)
+  ha-card-background: var(--liquid-card-background)
+  ha-card-backdrop-filter: var(--liquid-card-filter)
+  ha-card-box-shadow: var(--liquid-shadow)
+  card-background-color: var(--liquid-card-fallback)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--liquid-chip-background)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#2A8C8C'
+  accent-color: '#E0C9A0'
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--liquid-dialog-background)
+  ha-dialog-scrim-backdrop-filter: var(--liquid-dialog-scrim)
+  modes:
+    light:
+      bubble-main-background-color: rgba(255,255,255,0.8)
+      bubble-button-main-background-color: rgba(255,255,255,0.8)
+      zen-bg: rgba(255,255,255,0.8)
+      zen-icbg: rgba(0,0,0,0.06)
+      zen-ic: '#14292C'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 50%), rgba(255,255,255,0.8)
+      liquid-card-fallback: rgba(255,255,255,0.86)
+      liquid-card-filter: blur(12px) saturate(115%)
+      liquid-chip-background: rgba(255,255,255,0.84)
+      liquid-border: rgba(255,255,255,0.22)
+      liquid-shadow: 0 4px 12px rgba(35,45,70,0.07), inset 0 1px 0 rgba(255,255,255,0.25)
+      liquid-dialog-background: rgba(255,255,255,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(82%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(42,140,140,0.16) 0%, rgba(42,140,140,0) 60%), linear-gradient(180deg, #EEF5F4 0%, #DDEBE9 100%) fixed'
+      primary-background-color: '#EEF5F4'
+      secondary-background-color: '#DDEBE9'
+      app-header-background-color: '#EEF5F4'
+      app-theme-color: '#EEF5F4'
+      app-header-text-color: '#14292C'
+      app-header-border-bottom: 1px solid rgba(0,0,0,0.06)
+      sidebar-background-color: '#EEF5F4'
+      primary-text-color: '#14292C'
+      secondary-text-color: '#5B7275'
+      state-icon-color: '#5B7275'
+      divider-color: rgba(0,0,0,0.12)
+      state-light-active-color: '#E8B04A'
+    dark:
+      bubble-main-background-color: rgba(16,34,40,0.62)
+      bubble-button-main-background-color: rgba(16,34,40,0.62)
+      zen-bg: rgba(16,34,40,0.62)
+      zen-icbg: rgba(255,255,255,0.1)
+      zen-ic: '#E8F3F3'
+      liquid-card-background: linear-gradient(160deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%), rgba(16,34,40,0.62)
+      liquid-card-fallback: rgba(16,34,40,0.86)
+      liquid-card-filter: blur(20px) saturate(115%)
+      liquid-chip-background: rgba(16,34,40,0.84)
+      liquid-border: rgba(255,255,255,0.07)
+      liquid-shadow: 0 6px 20px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.05)
+      liquid-dialog-background: rgba(16,34,40,0.97)
+      liquid-dialog-scrim: blur(12px) brightness(62%)
+      lovelace-background: 'radial-gradient(1200px 700px at 15% -10%, rgba(42,140,140,0.22) 0%, rgba(42,140,140,0) 60%), linear-gradient(180deg, #08161A 0%, #0D2026 100%) fixed'
+      primary-background-color: '#08161A'
+      secondary-background-color: '#0D2026'
+      app-header-background-color: '#08161A'
+      app-theme-color: '#08161A'
+      app-header-text-color: '#E8F3F3'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.06)
+      sidebar-background-color: '#08161A'
+      primary-text-color: '#E8F3F3'
+      secondary-text-color: '#9FB9BB'
+      state-icon-color: '#9FB9BB'
+      divider-color: rgba(255,255,255,0.1)
+      state-light-active-color: '#F2CF7E'
+Festive Christmas:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--fest-border)
+  ha-card-background: var(--fest-card)
+  ha-card-backdrop-filter: blur(14px) saturate(120%)
+  ha-card-box-shadow: var(--fest-shadow)
+  card-background-color: var(--fest-card-solid)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--fest-chip)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#B85C5C'
+  accent-color: '#CDB27A'
+  dark-primary-color: '#B85C5C'
+  light-primary-color: '#CDB27A'
+  state-active-color: '#B85C5C'
+  state-icon-active-color: '#B85C5C'
+  state-light-active-color: '#E6C994'
+  state-switch-active-color: '#B85C5C'
+  state-cover-open-color: '#CDB27A'
+  state-media_player-active-color: '#CDB27A'
+  state-person-home-color: '#6FBF8A'
+  state-lock-locked-color: '#6FBF8A'
+  success-color: '#6FBF8A'
+  bubble-accent-color: '#B85C5C'
+  bubble-border-radius: 22px
+  bubble-main-background-color: var(--fest-chip)
+  bubble-secondary-background-color: var(--fest-control)
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--fest-dialog)
+  card-mod-theme: Festive Christmas
+  card-mod-card: "ha-card {\n  background: var(--fest-card);\n  border: 1px solid var(--fest-border);\n  box-shadow: var(--fest-shadow);\n  backdrop-filter: blur(14px) saturate(120%);\n  -webkit-backdrop-filter: blur(14px) saturate(120%);\n}"
+  modes:
+    dark:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.015) 46%, rgba(205,178,122,0.03) 100%), rgba(14,32,24,0.82)
+      fest-card-solid: rgba(14,32,24,0.82)
+      fest-chip: rgba(16,36,27,0.86)
+      fest-control: rgba(255,255,255,0.10)
+      fest-border: rgba(255,255,255,0.11)
+      fest-shadow: 0 6px 16px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.10)
+      fest-dialog: rgba(14,32,24,0.96)
+      lovelace-background: 'linear-gradient(180deg, #0A1A1366 0%, #0A1A13B3 100%) fixed, url(''/local/liquid-home/weihnachten_dezent.jpg'') center / cover no-repeat fixed, #0A1A13'
+      primary-background-color: '#0A1A13'
+      secondary-background-color: '#0E241A'
+      app-header-background-color: '#0A1A13'
+      app-theme-color: '#0A1A13'
+      app-header-text-color: '#F7F2E8'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.08)
+      primary-text-color: '#F7F2E8'
+      secondary-text-color: '#CFC6B4'
+      divider-color: rgba(255,255,255,0.10)
+      state-icon-color: '#CFC6B4'
+    light:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.05) 48%, rgba(205,178,122,0.03) 100%), rgba(255,252,246,0.86)
+      fest-card-solid: rgba(255,252,246,0.86)
+      fest-chip: rgba(255,252,246,0.86)
+      fest-control: rgba(0,0,0,0.06)
+      fest-border: rgba(255,255,255,0.45)
+      fest-shadow: 0 4px 12px rgba(40,30,20,0.10), inset 0 1px 0 rgba(255,255,255,0.5)
+      fest-dialog: rgba(255,252,246,0.97)
+      lovelace-background: 'radial-gradient(120% 60% at 15% 0%, rgba(184,92,92,0.10) 0%, transparent 60%), radial-gradient(90% 50% at 100% 100%, rgba(205,178,122,0.07) 0%, transparent 60%), #FAF6EE'
+      primary-background-color: '#FAF6EE'
+      app-header-background-color: '#FAF6EE'
+      app-theme-color: '#FAF6EE'
+      app-header-text-color: '#2A1E14'
+      primary-text-color: '#2A1E14'
+      secondary-text-color: '#2A1E14AA'
+      divider-color: rgba(0,0,0,0.10)
+Festive New Year:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--fest-border)
+  ha-card-background: var(--fest-card)
+  ha-card-backdrop-filter: blur(14px) saturate(120%)
+  ha-card-box-shadow: var(--fest-shadow)
+  card-background-color: var(--fest-card-solid)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--fest-chip)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#FFD166'
+  accent-color: '#C7B8FF'
+  dark-primary-color: '#FFD166'
+  light-primary-color: '#C7B8FF'
+  state-active-color: '#FFD166'
+  state-icon-active-color: '#FFD166'
+  state-light-active-color: '#FFE29A'
+  state-switch-active-color: '#FFD166'
+  state-cover-open-color: '#C7B8FF'
+  state-media_player-active-color: '#C7B8FF'
+  state-person-home-color: '#4ADE80'
+  state-lock-locked-color: '#4ADE80'
+  success-color: '#4ADE80'
+  bubble-accent-color: '#FFD166'
+  bubble-border-radius: 22px
+  bubble-main-background-color: var(--fest-chip)
+  bubble-secondary-background-color: var(--fest-control)
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--fest-dialog)
+  card-mod-theme: Festive New Year
+  card-mod-card: "ha-card {\n  background: var(--fest-card);\n  border: 1px solid var(--fest-border);\n  box-shadow: var(--fest-shadow);\n  backdrop-filter: blur(14px) saturate(120%);\n  -webkit-backdrop-filter: blur(14px) saturate(120%);\n}"
+  modes:
+    dark:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.015) 46%, rgba(255,209,102,0.06) 100%), rgba(16,20,46,0.80)
+      fest-card-solid: rgba(16,20,46,0.80)
+      fest-chip: rgba(18,23,52,0.84)
+      fest-control: rgba(255,255,255,0.10)
+      fest-border: rgba(255,255,255,0.11)
+      fest-shadow: 0 6px 16px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.10)
+      fest-dialog: rgba(16,20,46,0.96)
+      lovelace-background: 'radial-gradient(120% 60% at 15% 0%, rgba(255,209,102,0.20) 0%, transparent 60%), radial-gradient(90% 50% at 100% 100%, rgba(199,184,255,0.18) 0%, transparent 60%), linear-gradient(180deg, #121A3D 0%, #070A1E 70%) fixed, #070A1E'
+      primary-background-color: '#070A1E'
+      secondary-background-color: '#121A3D'
+      app-header-background-color: '#070A1E'
+      app-theme-color: '#070A1E'
+      app-header-text-color: '#FFFDF5'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.08)
+      primary-text-color: '#FFFDF5'
+      secondary-text-color: '#C9CCE6'
+      divider-color: rgba(255,255,255,0.10)
+      state-icon-color: '#C9CCE6'
+    light:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.05) 48%, rgba(255,209,102,0.06) 100%), rgba(252,251,255,0.84)
+      fest-card-solid: rgba(252,251,255,0.84)
+      fest-chip: rgba(252,251,255,0.84)
+      fest-control: rgba(0,0,0,0.06)
+      fest-border: rgba(255,255,255,0.45)
+      fest-shadow: 0 4px 12px rgba(40,30,20,0.10), inset 0 1px 0 rgba(255,255,255,0.5)
+      fest-dialog: rgba(252,251,255,0.97)
+      lovelace-background: 'radial-gradient(120% 60% at 15% 0%, rgba(255,209,102,0.20) 0%, transparent 60%), radial-gradient(90% 50% at 100% 100%, rgba(199,184,255,0.18) 0%, transparent 60%), #F4F2FB'
+      primary-background-color: '#F4F2FB'
+      app-header-background-color: '#F4F2FB'
+      app-theme-color: '#F4F2FB'
+      app-header-text-color: '#16163A'
+      primary-text-color: '#16163A'
+      secondary-text-color: '#16163AAA'
+      divider-color: rgba(0,0,0,0.10)
+Festive Easter:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--fest-border)
+  ha-card-background: var(--fest-card)
+  ha-card-backdrop-filter: blur(14px) saturate(120%)
+  ha-card-box-shadow: var(--fest-shadow)
+  card-background-color: var(--fest-card-solid)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--fest-chip)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#F48FB1'
+  accent-color: '#9CCC65'
+  dark-primary-color: '#F48FB1'
+  light-primary-color: '#9CCC65'
+  state-active-color: '#F48FB1'
+  state-icon-active-color: '#F48FB1'
+  state-light-active-color: '#FFE082'
+  state-switch-active-color: '#F48FB1'
+  state-cover-open-color: '#9CCC65'
+  state-media_player-active-color: '#9CCC65'
+  state-person-home-color: '#81C784'
+  state-lock-locked-color: '#81C784'
+  success-color: '#81C784'
+  bubble-accent-color: '#F48FB1'
+  bubble-border-radius: 22px
+  bubble-main-background-color: var(--fest-chip)
+  bubble-secondary-background-color: var(--fest-control)
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--fest-dialog)
+  card-mod-theme: Festive Easter
+  card-mod-card: "ha-card {\n  background: var(--fest-card);\n  border: 1px solid var(--fest-border);\n  box-shadow: var(--fest-shadow);\n  backdrop-filter: blur(14px) saturate(120%);\n  -webkit-backdrop-filter: blur(14px) saturate(120%);\n}"
+  modes:
+    dark:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.015) 46%, rgba(255,224,130,0.05) 100%), rgba(30,32,46,0.80)
+      fest-card-solid: rgba(30,32,46,0.80)
+      fest-chip: rgba(33,36,52,0.84)
+      fest-control: rgba(255,255,255,0.10)
+      fest-border: rgba(255,255,255,0.11)
+      fest-shadow: 0 6px 16px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.10)
+      fest-dialog: rgba(30,32,46,0.96)
+      lovelace-background: 'radial-gradient(120% 60% at 15% 0%, rgba(244,143,177,0.18) 0%, transparent 60%), radial-gradient(90% 50% at 100% 100%, rgba(156,204,101,0.16) 0%, transparent 60%), linear-gradient(180deg, #1F2433 0%, #14141F 70%) fixed, #14141F'
+      primary-background-color: '#14141F'
+      secondary-background-color: '#1F2433'
+      app-header-background-color: '#14141F'
+      app-theme-color: '#14141F'
+      app-header-text-color: '#FFF9FB'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.08)
+      primary-text-color: '#FFF9FB'
+      secondary-text-color: '#D8D2E0'
+      divider-color: rgba(255,255,255,0.10)
+      state-icon-color: '#D8D2E0'
+    light:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.05) 48%, rgba(255,224,130,0.05) 100%), rgba(255,253,248,0.86)
+      fest-card-solid: rgba(255,253,248,0.86)
+      fest-chip: rgba(255,253,248,0.86)
+      fest-control: rgba(0,0,0,0.06)
+      fest-border: rgba(255,255,255,0.45)
+      fest-shadow: 0 4px 12px rgba(40,30,20,0.10), inset 0 1px 0 rgba(255,255,255,0.5)
+      fest-dialog: rgba(255,253,248,0.97)
+      lovelace-background: 'radial-gradient(120% 60% at 15% 0%, rgba(244,143,177,0.18) 0%, transparent 60%), radial-gradient(90% 50% at 100% 100%, rgba(156,204,101,0.16) 0%, transparent 60%), #FBF7EF'
+      primary-background-color: '#FBF7EF'
+      app-header-background-color: '#FBF7EF'
+      app-theme-color: '#FBF7EF'
+      app-header-text-color: '#3A2E3A'
+      primary-text-color: '#3A2E3A'
+      secondary-text-color: '#3A2E3AAA'
+      divider-color: rgba(0,0,0,0.10)
+Festive Halloween:
+  primary-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-font-family-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif
+  ha-card-border-radius: 24px
+  ha-card-border-width: 1px
+  ha-card-border-style: solid
+  ha-card-border-color: var(--fest-border)
+  ha-card-background: var(--fest-card)
+  ha-card-backdrop-filter: blur(14px) saturate(120%)
+  ha-card-box-shadow: var(--fest-shadow)
+  card-background-color: var(--fest-card-solid)
+  mush-chip-border-radius: 16px
+  mush-chip-height: 36px
+  mush-chip-spacing: 8px
+  mush-chip-background: var(--fest-chip)
+  mush-card-primary-font-weight: '600'
+  mush-card-secondary-font-weight: '400'
+  primary-color: '#FF7A1A'
+  accent-color: '#9B5DE5'
+  dark-primary-color: '#FF7A1A'
+  light-primary-color: '#9B5DE5'
+  state-active-color: '#FF7A1A'
+  state-icon-active-color: '#FF7A1A'
+  state-light-active-color: '#FFB347'
+  state-switch-active-color: '#FF7A1A'
+  state-cover-open-color: '#9B5DE5'
+  state-media_player-active-color: '#9B5DE5'
+  state-person-home-color: '#9BE564'
+  state-lock-locked-color: '#9BE564'
+  success-color: '#9BE564'
+  bubble-accent-color: '#FF7A1A'
+  bubble-border-radius: 22px
+  bubble-main-background-color: var(--fest-chip)
+  bubble-secondary-background-color: var(--fest-control)
+  ha-dialog-surface-border-radius: 28px
+  ha-dialog-surface-background: var(--fest-dialog)
+  card-mod-theme: Festive Halloween
+  card-mod-card: "ha-card {\n  background: var(--fest-card);\n  border: 1px solid var(--fest-border);\n  box-shadow: var(--fest-shadow);\n  backdrop-filter: blur(14px) saturate(120%);\n  -webkit-backdrop-filter: blur(14px) saturate(120%);\n}"
+  modes:
+    dark:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.015) 46%, rgba(255,122,26,0.06) 100%), rgba(26,14,36,0.82)
+      fest-card-solid: rgba(26,14,36,0.82)
+      fest-chip: rgba(30,16,42,0.86)
+      fest-control: rgba(255,255,255,0.10)
+      fest-border: rgba(255,255,255,0.11)
+      fest-shadow: 0 6px 16px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.10)
+      fest-dialog: rgba(26,14,36,0.96)
+      lovelace-background: 'radial-gradient(120% 60% at 15% 0%, rgba(255,122,26,0.22) 0%, transparent 60%), radial-gradient(90% 50% at 100% 100%, rgba(155,93,229,0.20) 0%, transparent 60%), linear-gradient(180deg, #1E0F2A 0%, #0E0814 70%) fixed, #0E0814'
+      primary-background-color: '#0E0814'
+      secondary-background-color: '#1E0F2A'
+      app-header-background-color: '#0E0814'
+      app-theme-color: '#0E0814'
+      app-header-text-color: '#FFF4EA'
+      app-header-border-bottom: 1px solid rgba(255,255,255,0.08)
+      primary-text-color: '#FFF4EA'
+      secondary-text-color: '#D6C6E3'
+      divider-color: rgba(255,255,255,0.10)
+      state-icon-color: '#D6C6E3'
+    light:
+      fest-card: linear-gradient(135deg, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.05) 48%, rgba(255,122,26,0.06) 100%), rgba(253,249,255,0.84)
+      fest-card-solid: rgba(253,249,255,0.84)
+      fest-chip: rgba(253,249,255,0.84)
+      fest-control: rgba(0,0,0,0.06)
+      fest-border: rgba(255,255,255,0.45)
+      fest-shadow: 0 4px 12px rgba(40,30,20,0.10), inset 0 1px 0 rgba(255,255,255,0.5)
+      fest-dialog: rgba(253,249,255,0.97)
+      lovelace-background: 'radial-gradient(120% 60% at 15% 0%, rgba(255,122,26,0.22) 0%, transparent 60%), radial-gradient(90% 50% at 100% 100%, rgba(155,93,229,0.20) 0%, transparent 60%), #F7F0FA'
+      primary-background-color: '#F7F0FA'
+      app-header-background-color: '#F7F0FA'
+      app-theme-color: '#F7F0FA'
+      app-header-text-color: '#2A1636'
+      primary-text-color: '#2A1636'
+      secondary-text-color: '#2A1636AA'
+      divider-color: rgba(0,0,0,0.10)
